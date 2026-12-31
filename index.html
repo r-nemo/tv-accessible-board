@@ -339,6 +339,16 @@
       overflow: hidden;
       text-overflow: ellipsis;
     }
+    .btn-phrase:focus,
+    .btn-phrase.focused {
+      white-space: normal;
+      overflow: visible;
+      text-overflow: clip;
+      height: auto;
+      line-height: 1.35;
+      padding: 1.6vh 1.2vw;
+      word-break: break-word;
+    }
     .btn-pin-item {
       background: rgba(255, 213, 79, 0.12);
       border-color: rgba(255, 213, 79, 0.5);
